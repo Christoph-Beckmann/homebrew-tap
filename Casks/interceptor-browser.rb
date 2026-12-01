@@ -1,6 +1,6 @@
 cask "interceptor-browser" do
-  version "2.1.14"
-  sha256 "0688eaa98e45fd4532ff9cf3a901f642f009513d9a7d3181ab9132e0f0f7f672"
+  version "2.1.17"
+  sha256 "daa76db980c5b5efb6a55bd0b18a680e9b260431903470846b2340d45d363e72"
 
   url "https://github.com/Hacker-Valley-Media/Interceptor/releases/download/v#{version}/Interceptor-Browser-#{version}.pkg"
   name "Interceptor Browser"
